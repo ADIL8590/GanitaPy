@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.vscode/
+*.html
+.DS_Store
